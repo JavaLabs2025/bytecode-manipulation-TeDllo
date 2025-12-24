@@ -1,0 +1,8 @@
+{
+  "maxInheritanceDepth": 7,
+  "averageInheritanceDepth": 1.81,
+  "abc": 189362.57,
+  "averageOverriddenMethodsNumber": 0.87,
+  "averageFieldsNumber": 1.75
+}
+
